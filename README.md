@@ -1,3 +1,77 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ComfyUI ControlNet Aux Preprocessors: Depth, Pose, Canny and Line Maps
+
+**ComfyUI nodes that turn a photo into the depth, pose, edge or line map a ControlNet needs. This is the copy that the SECourses ComfyUI and SwarmUI installers set up.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Fannovel16/comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux)
+
+ComfyUI ControlNet Auxiliary Preprocessors is a node pack by Fannovel16. It reads an image and makes the hint image for a ControlNet: depth, body pose, soft edges, line art and more.
+
+The SECourses ComfyUI installer and the SwarmUI installer both clone this copy. It follows the original project with one change of our own: it stays on the albumentations package instead of albumentationsx, which conflicts with the insightface library that face nodes such as ReActor need.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><img src="https://img.youtube.com/vi/h4-F5Jx-HQo/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 6: No Powerful GPU? Run ComfyUI in Google Colab"></a><br><a href="https://www.youtube.com/watch?v=h4-F5Jx-HQo"><b>Generative AI Full Course - Lecture 6: No Powerful GPU? Run ComfyUI in Google Colab</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-6-stack-depth-pose-for-structural/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><img src="https://img.youtube.com/vi/sdD3--WbHZk/maxresdefault.jpg" width="100%" alt="How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets"></a><br><a href="https://www.youtube.com/watch?v=sdD3--WbHZk"><b>How to Update ComfyUI to V147 and SwarmUI on Windows: Zips, Bat Files, Models &amp; Presets</b></a><br><a href="https://furkangozukara.com/videos/don-t-reinstall-comfyui-update-comfyui-swarmui-models-and-presets-the/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [ComfyUI 1-Click Installer With Sage Attention on Windows: Install, Launch and Update](https://furkangozukara.com/guides/comfyui-1-click-install-sage-attention-windows/): Install ComfyUI on Windows with the 1-click installer: Sage Attention, Triton, xFormers and Flash Attention on Torch 2.13 and CUDA 13, plus launch flags.
+- [Z-Image Turbo Tutorial: LoRA Training, ControlNet Union & Presets](https://furkangozukara.com/apps/z-image-turbo-tutorial-lora-training-controlnet-union-presets/): Z-Image Turbo step by step: generate with ready SwarmUI presets, add Fun ControlNet Union and train LoRAs with Ostris AI Toolkit on GPUs from 6 GB.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+- [ComfyUI 1-Click Install & Run Tutorials](https://furkangozukara.com/playlists/comfyui-1-click-install-run-tutorials/): Install ComfyUI on Windows with one click and run the latest image, video and audio models with ready presets.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+- **[ComfyUI Latest Updates: New Models, Presets and Improvements](https://www.patreon.com/posts/173170104)**: ComfyUI update log with the latest four releases; V144 adds ten presets for Fibo 2.0, MOSS Image Edit and FastH3 Omni, for 106 ready presets in total. ([guide](https://furkangozukara.com/apps/comfyui-latest-updates-new-models-presets-and-improvements/))
+
+## ❓ Questions and answers
+
+**How do I install comfyui_controlnet_aux without errors?**
+
+The [ComfyUI Auto Installer on Patreon](https://www.patreon.com/posts/105023709) clones this copy into custom_nodes and installs its libraries together with the other node packs.
+
+**Does it work in SwarmUI?**
+
+Yes. The [SwarmUI installer](https://www.patreon.com/posts/114517862) puts the same node pack into the ComfyUI backend of SwarmUI.
+
+**What is different from the original node pack?**
+
+One requirement: this copy keeps albumentations, because albumentationsx conflicts with insightface. The nodes come from the original project.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # ComfyUI's ControlNet Auxiliary Preprocessors
 Plug-and-play [ComfyUI](https://github.com/comfyanonymous/ComfyUI) node sets for making [ControlNet](https://github.com/lllyasviel/ControlNet/) hint images
 
